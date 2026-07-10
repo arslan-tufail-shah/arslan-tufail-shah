@@ -81,8 +81,8 @@ My work sits at the intersection of **project management**, **software developme
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME" alt="GitHub Streak" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=arslan-tufail-shah&show_icons=true&theme=default" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arslan-tufail-shah" alt="GitHub Streak" height="165"/>
 </p>
 
 *(Replace `YOUR_GITHUB_USERNAME` above with your actual GitHub handle once the repo is live.)*
