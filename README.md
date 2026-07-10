@@ -85,7 +85,6 @@ My work sits at the intersection of **project management**, **software developme
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=arslan-tufail-shah" alt="GitHub Streak" height="165"/>
 </p>
 
-*(Replace `YOUR_GITHUB_USERNAME` above with your actual GitHub handle once the repo is live.)*
 
 ---
 
